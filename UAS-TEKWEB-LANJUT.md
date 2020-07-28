@@ -15,3 +15,7 @@
 ![Screenshot (269)](https://user-images.githubusercontent.com/62324517/88699284-56e9ff80-d131-11ea-90c9-523dfc597c5b.png)
 11. Setelah klik masuk, maka akan menampilkan tampilan seperti dibawah ini
 ![Screenshot (273)](https://user-images.githubusercontent.com/62324517/88699454-8ef14280-d131-11ea-8a13-b68bdd93187b.png)
+12. tampilan tambah alamat baru
+![Screenshot (270)](https://user-images.githubusercontent.com/62324517/88700561-13909080-d133-11ea-9505-7406df9f7ba1.png)
+13. tampilan edit
+![Screenshot (272) - Salin](https://user-images.githubusercontent.com/62324517/88700697-3f137b00-d133-11ea-9dd0-ef6568af374f.png)
